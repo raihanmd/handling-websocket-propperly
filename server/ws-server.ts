@@ -1,7 +1,7 @@
 import { WebSocketServer, WebSocket } from "ws";
 
 const PORT = 8081;
-const SERVER_CRASH_INTERVAL_SECOND = 60;
+const SERVER_CRASH_INTERVAL_SECOND = 20;
 
 let wss: WebSocketServer | null = null;
 let serverCrashTimer: NodeJS.Timeout | null = null;
